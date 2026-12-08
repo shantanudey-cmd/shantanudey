@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Shantanu Dey | Associate Professor, BITS Pilani (WILP)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        bits: {
+                            navy: '#1B2A4A',
+                            blue: '#213B70',
+                            gold: '#D4AF37',
+                            amber: '#F59E0B',
+                            red: '#C8102E'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-bits-navy selection:text-white">
+
+    <!-- Navigation Header -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand / Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-bits-navy text-white flex items-center justify-center font-serif font-bold text-xl shadow-md border-b-2 border-bits-gold">
+                        SD
+                    </div>
+                    <div>
+                        <a href="#" class="text-lg font-bold text-slate-900 tracking-tight block leading-none">Dr. Shantanu Dey</a>
+                        <span class="text-xs font-medium text-bits-blue tracking-wide uppercase">Associate Professor • BITS Pilani</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-sm font-medium text-slate-600 hover:text-bits-navy transition-colors">About & WILP</a>
+                    <a href="#research" class="text-sm font-medium text-slate-600 hover:text-bits-navy transition-colors">Publications</a>
+                    <a href="#conferences" class="text-sm font-medium text-slate-600 hover:text-bits-navy transition-colors">Conferences</a>
+                    <a href="#teaching" class="text-sm font-medium text-slate-600 hover:text-bits-navy transition-colors">Courses</a>
+                    <a href="#contact" class="px-4 py-2.5 rounded-xl bg-bits-navy text-white text-sm font-medium hover:bg-bits-blue transition-all shadow-sm hover:shadow">
+                        Connect
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="p-2.5 rounded-xl text-slate-600 hover:text-bits-navy hover:bg-slate-100 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2 shadow-lg">
+            <a href="#about" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100">About & BITS WILP</a>
+            <a href="#research" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100">Research & Scholar</a>
+            <a href="#conferences" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100">Conferences</a>
+            <a href="#teaching" class="block px-3 py-2.5 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-100">Courses Taught</a>
+            <a href="#contact" class="block px-3 py-2.5 rounded-xl text-base font-medium bg-bits-navy text-white text-center mt-2">Connect & Profiles</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative bg-gradient-to-br from-bits-navy via-bits-blue to-slate-900 text-white overflow-hidden">
+        <!-- Subtle Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <pattern id="grid-pattern" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="1"/>
+                    </pattern>
+                </defs>
+                <rect width="100%" height="100%" fill="url(#grid-pattern)" />
+            </svg>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Column: Intro & Badges -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 backdrop-blur-sm text-xs sm:text-sm font-medium text-amber-300">
+                        <i class="fas fa-university"></i>
+                        <span>Birla Institute of Technology & Science (BITS), Pilani — Off-Campus WILP</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif font-bold tracking-tight leading-tight">
+                        Dr. Shantanu Dey
+                    </h1>
+                    
+                    <p class="text-xl sm:text-2xl text-slate-200 font-light">
+                        Associate Professor • Information Systems, AI-ML & Industry 4.0
+                    </p>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
+                        Bridging rigorous academic inquiry with real-world enterprise transformation. Researching decentralized technologies, Edge-AI, 5G-enabled supply chain resilience, and human-AI privacy dynamics while mentoring working professionals across India's technology and manufacturing sectors.
+                    </p>
+
+                    <!-- Research Domain Pills -->
+                    <div class="flex flex-wrap gap-2 pt-2">
+                        <span class="px-3 py-1.5 rounded-lg bg-white/10 text-slate-100 text-xs font-medium border border-white/10">Information Systems</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white/10 text-slate-100 text-xs font-medium border border-white/10">AI & Machine Learning</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white/10 text-slate-100 text-xs font-medium border border-white/10">Industry 4.0 & Digital Twin</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white/10 text-slate-100 text-xs font-medium border border-white/10">Edge Computing & 5G</span>
+                        <span class="px-3 py-1.5 rounded-lg bg-white/10 text-slate-100 text-xs font-medium border border-white/10">Supply Chain Resilience</span>
+                    </div>
+
+                    <!-- External Profile Links -->
+                    <div class="flex flex-wrap items-center gap-4 pt-4">
+                        <a href="https://scholar.google.com/citations?user=31-AEvgAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" 
+                           class="inline-flex items-center px-5 py-3 rounded-xl bg-white text-bits-navy font-semibold text-sm hover:bg-amber-50 transition-all shadow-lg hover:shadow-xl">
+                            <i class="fas fa-graduation-cap text-blue-600 mr-2.5 text-lg"></i>
+                            Google Scholar Profile
+                        </a>
+                        <a href="https://www.linkedin.com/in/shantanudey" target="_blank" rel="noopener noreferrer" 
+                           class="inline-flex items-center px-5 py-3 rounded-xl bg-[#0A66C2] text-white font-semibold text-sm hover:bg-[#004182] transition-all shadow-lg hover:shadow-xl border border-white/10">
+                            <i class="fab fa-linkedin mr-2.5 text-lg"></i>
+                            LinkedIn (linkedin.com/shantanudey)
+                        </a>
+                        <button onclick="copyCitationInfo()" 
+                                class="inline-flex items-center px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white font-medium text-sm transition-all border border-white/20">
+                            <i class="fas fa-copy mr-2"></i>
+                            Copy Academic Bio
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column: Google Scholar Impact Card -->
+                <div class="lg:col-span-4">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 sm:p-8 shadow-2xl">
+                        <div class="flex items-center justify-between border-b border-white/15 pb-4 mb-6">
+                            <div>
+                                <h2 class="text-lg font-bold text-white flex items-center">
+                                    <i class="fas fa-chart-line text-amber-400 mr-2"></i>
+                                    Scholar Impact Metrics
+                                </h2>
+                                <p class="text-xs text-slate-300 mt-0.5">Verified Google Scholar Indices</p>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-md bg-emerald-500/20 text-emerald-300 text-xs font-semibold border border-emerald-400/30">
+                                Active Researcher
+                            </span>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-4 text-center mb-6">
+                            <div class="bg-slate-900/50 rounded-xl p-4 border border-white/10">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">100+</div>
+                                <div class="text-xs text-slate-300 font-medium mt-1">Citations</div>
+                            </div>
+                            <div class="bg-slate-900/50 rounded-xl p-4 border border-white/10">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-white">5</div>
+                                <div class="text-xs text-slate-300 font-medium mt-1">h-index</div>
+                            </div>
+                            <div class="bg-slate-900/50 rounded-xl p-4 border border-white/10">
+                                <div class="text-2xl sm:text-3xl font-extrabold text-white">4</div>
+                                <div class="text-xs text-slate-300 font-medium mt-1">i10-index</div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3 text-xs sm:text-sm text-slate-200 bg-slate-900/40 rounded-xl p-4 border border-white/10">
+                            <div class="flex items-start space-x-2.5">
+                                <i class="fas fa-award text-amber-400 mt-1"></i>
+                                <span><strong>Ph.D. in Information Systems</strong> — Indian Institute of Management (IIM) Indore</span>
+                            </div>
+                            <div class="flex items-start space-x-2.5">
+                                <i class="fas fa-building-columns text-amber-400 mt-1"></i>
+                                <span><strong>Faculty Member</strong> — BITS Pilani Work Integrated Learning Programmes (WILP)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-20">
+
+        <!-- Section 1: About & BITS Pilani WILP Program Details -->
+        <section id="about" class="scroll-mt-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+                <!-- Academic Biography -->
+                <div class="lg:col-span-6 bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center space-x-2 text-bits-blue font-semibold text-xs uppercase tracking-wider mb-3">
+                            <span class="w-2 h-2 rounded-full bg-bits-gold"></span>
+                            <span>Academic Profile</span>
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-slate-900 mb-4">
+                            Advancing Digital Strategy & Intelligent Operations
+                        </h2>
+                        <div class="space-y-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+                            <p>
+                                Dr. Shantanu Dey serves as an <strong>Associate Professor</strong> with the Work Integrated Learning Programmes (WILP) division at <strong>BITS Pilani</strong>. Holding a doctoral specialization in Information Systems from <strong>IIM Indore</strong>, his academic work examines how emerging technologies reshape organizational resilience, decision-making under duress, and enterprise architecture.
+                            </p>
+                            <p>
+                                His research employs multi-method empirical approaches—including Grounded Theory, Design Science Research, Case Studies, and Abductive Modeling—to investigate Edge AI, 5G-IIoT synchronization, blockchain governance in megaprojects, and behavioral privacy calculus in Large Language Models (LLMs).
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-slate-100 grid grid-cols-2 gap-4">
+                        <div>
+                            <span class="text-xs text-slate-400 uppercase font-semibold block">Primary Affiliation</span>
+                            <span class="text-sm font-bold text-slate-800">BITS Pilani (Off-Campus WILP)</span>
+                        </div>
+                        <div>
+                            <span class="text-xs text-slate-400 uppercase font-semibold block">Doctoral Alma Mater</span>
+                            <span class="text-sm font-bold text-slate-800">IIM Indore (Information Systems)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BITS Pilani WILP Program Highlight Card -->
+                <div class="lg:col-span-6 bg-gradient-to-br from-slate-900 to-bits-navy text-white rounded-2xl p-6 sm:p-8 shadow-md border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-semibold border border-amber-400/30">
+                                Off-Campus Academic Division
+                            </span>
+                            <i class="fas fa-laptop-code text-2xl text-amber-400"></i>
+                        </div>
+                        <h3 class="text-2xl font-serif font-bold text-white mb-3">
+                            BITS Pilani Work Integrated Learning Programmes (WILP)
+                        </h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                            BITS Pilani WILP is India's premier continuing education initiative designed specifically for working professionals across IT, manufacturing, automotive, and analytics industries—allowing engineers and managers to pursue rigorous M.Tech., MBA, and Post-Graduate degrees without career breaks.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+                                <div class="text-amber-400 font-bold text-sm mb-1 flex items-center">
+                                    <i class="fas fa-industry mr-2"></i> Experiential Pedagogy
+                                </div>
+                                <p class="text-xs text-slate-300 leading-relaxed">
+                                    Integrates workplace projects, virtual/remote labs, and real-world industry case studies directly into the curriculum.
+                                </p>
+                            </div>
+                            <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+                                <div class="text-amber-400 font-bold text-sm mb-1 flex items-center">
+                                    <i class="fas fa-certificate mr-2"></i> Academic Parity
+                                </div>
+                                <p class="text-xs text-slate-300 leading-relaxed">
+                                    Maintains the exact academic rigor, continuous evaluation standards, and degree status of BITS Pilani on-campus programs.
+                                </p>
+                            </div>
+                            <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+                                <div class="text-amber-400 font-bold text-sm mb-1 flex items-center">
+                                    <i class="fas fa-network-wired mr-2"></i> Industry Ecosystem
+                                </div>
+                                <p class="text-xs text-slate-300 leading-relaxed">
+                                    Collaborates with leading global tech & manufacturing enterprises to upskill over 40,000+ working professionals nationwide.
+                                </p>
+                            </div>
+                            <div class="bg-white/5 rounded-xl p-4 border border-white/10">
+                                <div class="text-amber-400 font-bold text-sm mb-1 flex items-center">
+                                    <i class="fas fa-chalkboard-user mr-2"></i> Live Interactive Delivery
+                                </div>
+                                <p class="text-xs text-slate-300 leading-relaxed">
+                                    Weekend live faculty lectures, cloud-hosted analytics environments, and dissertation supervision tailored for practitioners.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Google Scholar Publications & Research Papers -->
+        <section id="research" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <div class="inline-flex items-center space-x-2 text-bits-blue font-semibold text-xs uppercase tracking-wider mb-2">
+                        <span class="w-2 h-2 rounded-full bg-bits-gold"></span>
+                        <span>Peer-Reviewed Scholarship</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-serif font-bold text-slate-900">
+                        Selected Research Publications
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-1">
+                        Journal articles and peer-reviewed book chapters indexed on Google Scholar.
+                    </p>
+                </div>
+
+                <!-- Interactive Filter Buttons -->
+                <div class="flex flex-wrap gap-2" id="pub-filters">
+                    <button data-filter="all" class="pub-filter-btn active px-4 py-2 rounded-xl text-xs font-semibold bg-bits-navy text-white transition-all shadow-sm">
+                        All Publications (8)
+                    </button>
+                    <button data-filter="journal" class="pub-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all">
+                        Journal Articles
+                    </button>
+                    <button data-filter="chapter" class="pub-filter-btn px-4 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all">
+                        Book Chapters
+                    </button>
+                </div>
+            </div>
+
+            <!-- Publications List -->
+            <div class="space-y-4" id="publications-container">
+                <!-- Publication 1 (2026) -->
+                <article data-category="journal" class="pub-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-xs font-bold border border-blue-200">2026</span>
+                                <span class="px-2.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold border border-emerald-200">Journal Article</span>
+                                <span class="text-xs font-semibold text-slate-500">International Journal of Information Management (IJIM)</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                                Privacy calculus and disclosure in LLMs: The role of privacy controls, nudges, and perceived anthropomorphism
+                            </h3>
+                            <p class="text-sm text-slate-600">
+                                <strong>Authors:</strong> <span class="text-bits-navy font-semibold">S. Dey</span>, S. Kumar
+                            </p>
+                            <p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                                Investigates user self-disclosure behaviors when interacting with Large Language Models, examining how interface privacy controls, behavioral nudges, and human-like cues shape perceived privacy risks and benefits.
+                            </p>
+                        </div>
+                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-start shrink-0 gap-2 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
+                            <div class="px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-center">
+                                <span class="text-xs font-bold text-amber-800 block">5 Citations</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Publication 2 (2025) -->
+                <article data-category="journal" class="pub-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-xs font-bold border border-blue-200">2025</span>
+                                <span class="px-2.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold border border-emerald-200">Journal Article</span>
+                                <span class="text-xs font-semibold text-slate-500">Communications of the Association for Information Systems (CAIS), Vol. 57(1)</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                                Supply Chain Resilience and Sustainable Digital Transformation with Next-Generation Connectivity in a Smart Port
+                            </h3>
+                            <p class="text-sm text-slate-600">
+                                <strong>Authors:</strong> <span class="text-bits-navy font-semibold">S. Dey</span>, R. Mishra
+                            </p>
+                            <p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                                Examines how next-generation wireless connectivity (5G) acts as an infrastructural catalyst for sustainable digital transformation and operational resilience in complex smart maritime logistics.
+                            </p>
+                        </div>
+                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-start shrink-0 gap-2 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
+                            <div class="px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-center">
+                                <span class="text-xs font-bold text-amber-800 block">10 Citations</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Publication 3 (2025) -->
+                <article data-category="journal" class="pub-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-xs font-bold border border-blue-200">2025</span>
+                                <span class="px-2.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold border border-emerald-200">Journal Article</span>
+                                <span class="text-xs font-semibold text-slate-500">Communications of the Association for Information Systems (CAIS), Vol. 56(1), 32</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                                Blockchain in Megaproject Execution – A Systematic Literature Review and an Information Systems Research Agenda
+                            </h3>
+                            <p class="text-sm text-slate-600">
+                                <strong>Authors:</strong> <span class="text-bits-navy font-semibold">S. Dey</span>, R. Mishra
+                            </p>
+                            <p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                                Synthesizes distributed ledger applications across large-scale infrastructure megaprojects, establishing an Information Systems research roadmap for trust, smart contracts, and multi-stakeholder coordination.
+                            </p>
+                        </div>
+                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-start shrink-0 gap-2 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
+                            <div class="px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-center">
+                                <span class="text-xs font-bold text-amber-800 block">10 Citations</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Publication 4 (2024) -->
+                <article data-category="journal" class="pub-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-xs font-bold border border-blue-200">2024</span>
+                                <span class="px-2.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold border border-emerald-200">Journal Article</span>
+                                <span class="text-xs font-semibold text-slate-500">Journal of Organizational Computing and Electronic Commerce</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                                Fostering Information Sharing Willingness: An Organizational Privacy Calculus for Industry 4.0 Supply Chains
+                            </h3>
+                            <p class="text-sm text-slate-600">
+                                <strong>Authors:</strong> <span class="text-bits-navy font-semibold">Shantanu Dey</span>, S. Kumar
+                            </p>
+                            <p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                                Develops an organizational-level privacy calculus model explaining how manufacturing enterprises balance competitive data confidentiality against collaborative data-sharing benefits in Industry 4.0 ecosystems.
+                            </p>
+                        </div>
+                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-start shrink-0 gap-2 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
+                            <div class="px-3 py-1.5 rounded-xl bg-amber-50 border border-amber-200 text-center">
+                                <span class="text-xs font-bold text-amber-800 block">14 Citations</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Publication 5 (2023 - Flagship Paper) -->
+                <article data-category="journal" class="pub-card bg-white rounded-2xl p-6 border-2 border-amber-200/80 shadow-sm hover:shadow-md transition-all relative">
+                    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-xs font-bold border border-blue-200">2023</span>
+                                <span class="px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-800 text-xs font-bold border border-amber-300">Most Cited Paper</span>
+                                <span class="text-xs font-semibold text-slate-500">Sustainable Manufacturing and Service Economics, Vol. 2, 100008</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                                Surviving major disruptions: Building supply chain resilience and visibility through rapid information flow and real-time insights at the “edge”
+                            </h3>
+                            <p class="text-sm text-slate-600">
+                                <strong>Author:</strong> <span class="text-bits-navy font-semibold">Shantanu Dey</span>
+                            </p>
+                            <p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
+                                Demonstrates how decentralized Edge Computing architectures enable real-time visibility, localized intelligence, and rapid response capabilities to survive systemic supply chain shocks.
+                            </p>
+                        </div>
+                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-start shrink-0 gap-2 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
+                            <div class="px-3 py-1.5 rounded-xl bg-amber-400 text-slate-900 text-center shadow-sm">
+                                <span class="text-xs font-extrabold block">59 Citations</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Publication 6 (2023 Chapter) -->
+                <article data-category="chapter" class="pub-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-xs font-bold border border-blue-200">2023</span>
+                                <span class="px-2.5 py-0.5 rounded-md bg-purple-50 text-purple-700 text-xs font-semibold border border-purple-200">Book Chapter</span>
+                                <span class="text-xs font-semibold text-slate-500">Organizations in Action — Digitalization and Sustainability in Management</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                                Diffusion of Innovations Model in Emerging Technologies – An Abductive Analysis and Theoretical Framework based on Secondary Data
+                            </h3>
+                            <p class="text-sm text-slate-600">
+                                <strong>Author:</strong> <span class="text-bits-navy font-semibold">Shantanu Dey</span>
+                            </p>
+                        </div>
+                        <div class="flex sm:flex-col items-center sm:items-end justify-between sm:justify-start shrink-0 gap-2 pt-2 sm:pt-0 border-t sm:border-t-0 border-slate-100">
+                            <div class="px-3 py-1.5 rounded-xl bg-slate-100 border border-slate-200 text-center">
+                                <span class="text-xs font-bold text-slate-700 block">2 Citations</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Publication 7 (2023 Chapter) -->
+                <article data-category="chapter" class="pub-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-xs font-bold border border-blue-200">2023</span>
+                                <span class="px-2.5 py-0.5 rounded-md bg-purple-50 text-purple-700 text-xs font-semibold border border-purple-200">Book Chapter</span>
+                                <span class="text-xs font-semibold text-slate-500">Organizations in Action — Digitalization and Sustainability in Management</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                                Churn Prediction Model – An Abductive Equivalence Study Linking Customer and Employee Churn Principles and Artificial Intelligence Driven Predictive Capability
+                            </h3>
+                            <p class="text-sm text-slate-600">
+                                <strong>Authors:</strong> U.K.R. Manish Kumar, <span class="text-bits-navy font-semibold">Shantanu Dey</span>, Abhishek Yellepeddy
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Publication 8 (2023 Chapter) -->
+                <article data-category="chapter" class="pub-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4">
+                        <div class="space-y-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-2.5 py-0.5 rounded-md bg-blue-50 text-blue-700 text-xs font-bold border border-blue-200">2023</span>
+                                <span class="px-2.5 py-0.5 rounded-md bg-purple-50 text-purple-700 text-xs font-semibold border border-purple-200">Book Chapter</span>
+                                <span class="text-xs font-semibold text-slate-500">Organizations in Action — Digitalization and Sustainability in Management</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-slate-900 leading-snug">
+                                Privacy by Design as Technology Adoption in Collaborative Supply Chains – A Technology Organization Environment and Organization Information Processing Perspective
+                            </h3>
+                            <p class="text-sm text-slate-600">
+                                <strong>Author:</strong> <span class="text-bits-navy font-semibold">Shantanu Dey</span>
+                            </p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Section 3: International Conferences & Proceedings -->
+        <section id="conferences" class="scroll-mt-24">
+            <div class="mb-8">
+                <div class="inline-flex items-center space-x-2 text-bits-blue font-semibold text-xs uppercase tracking-wider mb-2">
+                    <span class="w-2 h-2 rounded-full bg-bits-gold"></span>
+                    <span>Global Academic Forums</span>
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-serif font-bold text-slate-900">
+                    Conferences Attended & Proceedings
+                </h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-1">
+                    Peer-reviewed research presentations at premier international Information Systems and Operations Management conferences.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Conference 1: ICIS 2023 -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:border-bits-navy/40 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-bits-navy text-white text-xs font-bold">ICIS 2023</span>
+                            <span class="text-xs font-semibold text-amber-600 bg-amber-50 px-2.5 py-1 rounded-md border border-amber-200">Premier AIS Flagship</span>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2 leading-snug">
+                            Real-Time Distributed Technology-driven Information-Agility in Supply Chain 5G-Edge-IIoT Synchronization enabling Rapid Response for Resilience
+                        </h3>
+                        <p class="text-xs text-slate-500 mb-4">
+                            <strong>Venue:</strong> International Conference on Information Systems (ICIS 2023) • Association for Information Systems (AIS)
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-600">
+                        <span><strong>Co-author:</strong> Prof. Rajhans Mishra</span>
+                        <span class="text-bits-blue font-semibold">Full Paper</span>
+                    </div>
+                </div>
+
+                <!-- Conference 2: Edge AI Distributed Computing -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:border-bits-navy/40 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-bits-blue text-white text-xs font-bold">Conference Paper</span>
+                            <span class="text-xs font-semibold text-slate-600 bg-slate-100 px-2.5 py-1 rounded-md">Edge AI & Supply Chain</span>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2 leading-snug">
+                            Decision Under Duress: Edge AI in Distributed Computing for Supply Chain Responsiveness
+                        </h3>
+                        <p class="text-xs text-slate-500 mb-4">
+                            <strong>Focus:</strong> Low-latency autonomous decision support using Edge Artificial Intelligence during high-disruption operational environments.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-600">
+                        <span><strong>Author:</strong> Dr. Shantanu Dey</span>
+                        <span class="text-bits-blue font-semibold">Extended Abstract</span>
+                    </div>
+                </div>
+
+                <!-- Conference 3: SOM 2022 -->
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:border-bits-navy/40 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-lg bg-slate-800 text-white text-xs font-bold">SOM 2022</span>
+                            <span class="text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-md border border-emerald-200">Operations Research</span>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 mb-2 leading-snug">
+                            Surviving Major Disruptions: Role of Edge Computing and 5G as Emerging Technologies in Building Supply Chain Resilience – A Research Framework
+                        </h3>
+                        <p class="text-xs text-slate-500 mb-4">
+                            <strong>Venue:</strong> Supply and Operations Management (SOM) International Conference • Digital Supply Chain Track
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-600">
+                        <span><strong>Author:</strong> Dr. Shantanu Dey</span>
+                        <span class="text-bits-blue font-semibold">Research Framework</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Courses Taught (BITS Pilani WILP) -->
+        <section id="teaching" class="scroll-mt-24">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+                <div>
+                    <div class="inline-flex items-center space-x-2 text-bits-blue font-semibold text-xs uppercase tracking-wider mb-2">
+                        <span class="w-2 h-2 rounded-full bg-bits-gold"></span>
+                        <span>Curriculum & Instruction</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-serif font-bold text-slate-900">
+                        Courses Taught at BITS Pilani WILP
+                    </h2>
+                    <p class="text-slate-600 text-sm sm:text-base mt-1">
+                        Graduate-level courses delivered to working technology and management professionals across Industry 4.0, AI/ML, Strategy, and Analytics.
+                    </p>
+                </div>
+
+                <!-- Course Category Filter -->
+                <div class="flex flex-wrap gap-2">
+                    <button data-course-filter="all" class="course-filter-btn active px-3.5 py-2 rounded-xl text-xs font-semibold bg-bits-navy text-white transition-all shadow-sm">
+                        All Courses (10)
+                    </button>
+                    <button data-course-filter="ai" class="course-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all">
+                        AI, CV & NLP
+                    </button>
+                    <button data-course-filter="strategy" class="course-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all">
+                        Digital Strategy & Ops
+                    </button>
+                    <button data-course-filter="analytics" class="course-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 transition-all">
+                        Data & Python
+                    </button>
+                </div>
+            </div>
+
+            <!-- 10 Courses Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="courses-grid">
+                
+                <!-- 1. Digital Manufacturing -->
+                <div data-course-cat="strategy" class="course-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-bits-blue/30 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-4 border border-amber-200">
+                        <i class="fas fa-industry text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700">Industry 4.0 & Smart Factory</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Digital Manufacturing</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Cyber-physical production systems, Industrial IoT (IIoT), Digital Twins, additive manufacturing workflows, and smart factory integration.
+                    </p>
+                </div>
+
+                <!-- 2. Disruptive Applications of AI and Emerging Technologies -->
+                <div data-course-cat="ai" class="course-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-bits-blue/30 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-4 border border-blue-200">
+                        <i class="fas fa-microchip text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-blue-700">Emerging Tech & Innovation</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Disruptive Applications of AI and Emerging Technologies</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Enterprise deployment of Generative AI, Edge Computing, Blockchain, 5G, and autonomous systems to create sustainable competitive advantage.
+                    </p>
+                </div>
+
+                <!-- 3. Data Visualization and Communication -->
+                <div data-course-cat="analytics" class="course-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-bits-blue/30 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4 border border-emerald-200">
+                        <i class="fas fa-chart-pie text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Visual Analytics & Storytelling</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Data Visualization and Communication</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Cognitive perception principles, executive dashboard design, visual storytelling with complex datasets, and persuasive data communication.
+                    </p>
+                </div>
+
+                <!-- 4. IT and Digital Strategy -->
+                <div data-course-cat="strategy" class="course-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-bits-blue/30 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4 border border-indigo-200">
+                        <i class="fas fa-chess-knight text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-indigo-700">Enterprise Architecture</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">IT and Digital Strategy</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Strategic alignment of IT capabilities with business models, platform ecosystems, digital governance, and technology investment valuation.
+                    </p>
+                </div>
+
+                <!-- 5. Digital Transformation -->
+                <div data-course-cat="strategy" class="course-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-bits-blue/30 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center mb-4 border border-purple-200">
+                        <i class="fas fa-arrows-spin text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-purple-700">Organizational Change</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Digital Transformation</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        End-to-end organizational re-engineering, legacy modernization, agile operating models, and change leadership in the digital economy.
+                    </p>
+                </div>
+
+                <!-- 6. Computer Vision for Business -->
+                <div data-course-cat="ai" class="course-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-bits-blue/30 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-cyan-50 text-cyan-600 flex items-center justify-center mb-4 border border-cyan-200">
+                        <i class="fas fa-eye text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-cyan-700">Applied Deep Learning</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Computer Vision for Business</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Convolutional neural networks, object detection, automated visual quality inspection in manufacturing, and retail/healthcare vision analytics.
+                    </p>
+                </div>
+
+                <!-- 7. Business Analytics -->
+                <div data-course-cat="analytics" class="course-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-bits-blue/30 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center mb-4 border border-teal-200">
+                        <i class="fas fa-chart-line text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-teal-700">Decision Sciences</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Business Analytics</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Descriptive, predictive, and prescriptive modeling frameworks enabling data-driven managerial decision-making across enterprise functions.
+                    </p>
+                </div>
+
+                <!-- 8. Operations Management -->
+                <div data-course-cat="strategy" class="course-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-bits-blue/30 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center mb-4 border border-rose-200">
+                        <i class="fas fa-gears text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-rose-700">Supply Chain & Processes</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Operations Management</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Process optimization, capacity planning, lean systems, inventory control, and building resilient global supply chains against disruptions.
+                    </p>
+                </div>
+
+                <!-- 9. Natural Language Processing with Python -->
+                <div data-course-cat="ai" class="course-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-bits-blue/30 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-violet-50 text-violet-600 flex items-center justify-center mb-4 border border-violet-200">
+                        <i class="fas fa-language text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-violet-700">Text Analytics & LLMs</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Natural Language Processing with Python</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Text preprocessing, embeddings, sentiment mining, topic modeling, transformer architectures, and applied NLP pipelines in Python.
+                    </p>
+                </div>
+
+                <!-- 10. Introduction to Python -->
+                <div data-course-cat="analytics" class="course-card bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-bits-blue/30 transition-all">
+                    <div class="w-11 h-11 rounded-xl bg-slate-100 text-slate-700 flex items-center justify-center mb-4 border border-slate-200">
+                        <i class="fab fa-python text-xl"></i>
+                    </div>
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-slate-600">Programming Foundations</span>
+                    <h3 class="text-lg font-bold text-slate-900 mt-1 mb-2">Introduction to Python</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        Core programming constructs, data structures, object-oriented principles, and scientific computing libraries (NumPy, Pandas) for analytics.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Section 5: Connect & Academic Collaboration -->
+        <section id="contact" class="scroll-mt-24">
+            <div class="bg-white rounded-3xl p-8 sm:p-10 border border-slate-200 shadow-sm">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7 space-y-4">
+                        <span class="px-3 py-1 rounded-full bg-bits-navy/10 text-bits-navy text-xs font-bold uppercase tracking-wider">
+                            Research & Industry Collaboration
+                        </span>
+                        <h2 class="text-2xl sm:text-3xl font-serif font-bold text-slate-900">
+                            Connect with Dr. Shantanu Dey
+                        </h2>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                            Open to interdisciplinary research collaborations in Information Systems, Edge-AI supply chain resilience, and LLM privacy governance, as well as industry advisory and WILP dissertation mentorship.
+                        </p>
+                        <div class="pt-2 flex flex-wrap gap-4">
+                            <a href="https://www.linkedin.com/in/shantanudey" target="_blank" rel="noopener noreferrer" 
+                               class="inline-flex items-center px-5 py-3 rounded-xl bg-[#0A66C2] text-white font-semibold text-sm hover:bg-[#004182] transition-all shadow-sm">
+                                <i class="fab fa-linkedin mr-2 text-lg"></i>
+                                linkedin.com/shantanudey
+                            </a>
+                            <a href="https://scholar.google.com/citations?user=31-AEvgAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" 
+                               class="inline-flex items-center px-5 py-3 rounded-xl bg-slate-100 text-slate-800 font-semibold text-sm hover:bg-slate-200 transition-all border border-slate-200">
+                                <i class="fas fa-graduation-cap text-blue-600 mr-2 text-lg"></i>
+                                Google Scholar Citations
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-slate-50 rounded-2xl p-6 border border-slate-200">
+                        <h3 class="text-base font-bold text-slate-900 mb-3">Quick Inquiry Message</h3>
+                        <form id="contact-form" class="space-y-3">
+                            <div>
+                                <input type="text" id="sender-name" required placeholder="Your Name & Affiliation" 
+                                       class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-bits-navy">
+                            </div>
+                            <div>
+                                <select id="inquiry-topic" class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm text-slate-700 focus:outline-none focus:ring-2 focus:ring-bits-navy">
+                                    <option value="Research Collaboration">Research Collaboration / Co-authorship</option>
+                                    <option value="BITS WILP Supervision">BITS Pilani WILP Dissertation / Course Query</option>
+                                    <option value="Conference / Keynote">Conference / Speaking Invitation</option>
+                                    <option value="Industry Consulting">Industry 4.0 / AI Advisory</option>
+                                </select>
+                            </div>
+                            <div>
+                                <textarea id="sender-msg" rows="2" required placeholder="Brief note..." 
+                                          class="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-bits-navy"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-2.5 px-4 rounded-xl bg-bits-navy text-white font-semibold text-sm hover:bg-bits-blue transition-all shadow-sm">
+                                Prepare Message for LinkedIn
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-10 mt-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="text-center sm:text-left">
+                <p class="text-white font-serif font-bold text-base">Dr. Shantanu Dey</p>
+                <p class="text-xs mt-1">Associate Professor • Work Integrated Learning Programmes (WILP), BITS Pilani</p>
+            </div>
+            <div class="flex items-center space-x-6 text-sm">
+                <a href="https://scholar.google.com/citations?user=31-AEvgAAAAJ&hl=en" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">Google Scholar</a>
+                <a href="https://www.linkedin.com/in/shantanudey" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">LinkedIn</a>
+                <a href="#teaching" class="hover:text-white transition-colors">Courses</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Toast Notification Box (Replaces alert) -->
+    <div id="toast-box" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-700 flex items-center space-x-3 max-w-sm">
+            <i class="fas fa-check-circle text-emerald-400 text-lg"></i>
+            <span id="toast-message" class="text-sm font-medium">Action completed!</span>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Toast Notification Helper
+        function showToast(message) {
+            const toast = document.getElementById('toast-box');
+            const toastMsg = document.getElementById('toast-message');
+            toastMsg.textContent = message;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3500);
+        }
+
+        // Copy Academic Bio to Clipboard (using document.execCommand for iframe compatibility)
+        function copyCitationInfo() {
+            const bioText = "Dr. Shantanu Dey is an Associate Professor at BITS Pilani (Work Integrated Learning Programmes - WILP), specializing in Information Systems, AI-ML, Industry 4.0, Edge Computing, and Supply Chain Resilience. Google Scholar: https://scholar.google.com/citations?user=31-AEvgAAAAJ&hl=en | LinkedIn: https://www.linkedin.com/in/shantanudey";
+            const tempInput = document.createElement('textarea');
+            tempInput.value = bioText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast("Academic bio & profile links copied to clipboard!");
+            } catch (err) {
+                showToast("Unable to copy automatically.");
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Publication Filter Logic
+        const pubFilterBtns = document.querySelectorAll('.pub-filter-btn');
+        const pubCards = document.querySelectorAll('.pub-card');
+
+        pubFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                pubFilterBtns.forEach(b => {
+                    b.classList.remove('bg-bits-navy', 'text-white');
+                    b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                });
+                btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                btn.classList.add('bg-bits-navy', 'text-white');
+
+                const filter = btn.getAttribute('data-filter');
+                pubCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Course Category Filter Logic
+        const courseFilterBtns = document.querySelectorAll('.course-filter-btn');
+        const courseCards = document.querySelectorAll('.course-card');
+
+        courseFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                courseFilterBtns.forEach(b => {
+                    b.classList.remove('bg-bits-navy', 'text-white');
+                    b.classList.add('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                });
+                btn.classList.remove('bg-white', 'text-slate-700', 'border', 'border-slate-200');
+                btn.classList.add('bg-bits-navy', 'text-white');
+
+                const filter = btn.getAttribute('data-course-filter');
+                courseCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-course-cat') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Contact Form Handler
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('sender-name').value;
+            const topic = document.getElementById('inquiry-topic').value;
+            const msg = document.getElementById('sender-msg').value;
+            const formatted = `Hello Dr. Shantanu Dey,\n\nI am ${name} reaching out regarding ${topic}.\n\n${msg}`;
+            
+            const tempInput = document.createElement('textarea');
+            tempInput.value = formatted;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            showToast("Message copied! Opening LinkedIn profile...");
+            setTimeout(() => {
+                window.open('https://www.linkedin.com/in/shantanudey', '_blank', 'noopener,noreferrer');
+            }, 1200);
+        });
+    </script>
+</body>
+</html>
